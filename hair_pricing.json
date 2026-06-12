@@ -1,0 +1,24 @@
+{
+  "currency": "GBP",
+  "ready_to_wear_wigs": {
+    "bob_wigs": {
+      "8_inches": 120,
+      "10_inches": 140,
+      "12_inches": 165,
+      "14_inches": 180,
+      "16_inches": 220,
+      "18_inches": 260
+    },
+    "bone_straight_and_curly_wigs": {
+      "18_inches": 400,
+      "20_inches": 430,
+      "22_inches": 460,
+      "24_inches": 480,
+      "26_inches": 500
+    }
+  },
+  "custom_individual_bundles_rule": {
+    "action": "Do NOT give a price quote instantly.",
+    "instruction": "Politely inform the customer that individual bundle orders require a custom quote from our human team within 24 hours. To speed this up, ask them to reply with these 4 details: 1) Hair origin, 2) Number of bundles, 3) Frontal or Closure choice, 4) Desired color."
+  }
+}
